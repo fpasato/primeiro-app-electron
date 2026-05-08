@@ -1,0 +1,10 @@
+body{
+
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+
+    background-color: rgb(56, 64, 81);
+    color: #fff;
+
+}
